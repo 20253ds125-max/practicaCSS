@@ -4,6 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+     <style>
+        input:invalid, select:invalid, textarea:invalid, label :checked  {
+            border: 2px solid red;
+        }
+    </style>
 </head>
 <body>
     <form action="procesar.html" method="POST">
@@ -36,8 +41,9 @@
 <label for="terminos">Acepto los términos y condiciones de la plataforma</label>
 
 <label for="comentarios">Comentarios o sugerencias (Máximo 200 caracteres):</label>
-<textarea id="comentarios" name="comentarios" maxlength="200"></textarea>
+<textarea id="comentarios" name="comentarios" maxlength="200" required></textarea>
 
 <button type="submit">Enviar formulario</button>
+    </style>
 </body>
 </html>
